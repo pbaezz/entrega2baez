@@ -1,0 +1,16 @@
+{
+  "name": "entrega_1_backend_baez_pablo",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "./src/app.js",
+  "scripts": {
+    "start": "node ./src/app.js",
+    "dev": "nodemon ."
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
