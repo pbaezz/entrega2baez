@@ -64,5 +64,16 @@
     "stock": "5",
     "category": "Cdjs",
     "thumbnail": "https://pioneerdjstore.com/cdn/shop/files/xdj-1000mk22.png?v=1685058469"
+  },
+  {
+    "id": 7,
+    "title": "PIONEER XDJ X5",
+    "description": "Auricular DJ Profesional 3500 mW, 102 dB",
+    "code": "XDJX5",
+    "price": "60000",
+    "status": true,
+    "stock": "20",
+    "category": "Auriculares",
+    "thumbnail": "https://www.avbyfp.com/cdn/shop/products/2_6e9f0c22-e486-4db9-8356-07574c175e7a_2844x.png?v=1599172610"
   }
 ]
